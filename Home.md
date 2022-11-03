@@ -1,6 +1,7 @@
-# Chappie.ai
+# Description
+Welcome to the chappie.ai Wiki. This Wiki is designed to help you understand the architecture of the chappie.ai system as a whole. 
 
-### Description
+### What is Chappie?
 The following is a program for a generalized bot you can interact with in your console written in python3. This bot has been designed as a general framework for performing a multitude of tasks.
 
 # Launch Instructions
